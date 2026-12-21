@@ -65,3 +65,9 @@ The synthetic numbers come from a generator I wrote, so they show the pipeline
 works, not that the relationship is this strong in real markets. The 73% hit
 rate in the toy backtest has no costs or real bidding mechanics. A real answer
 needs months of data, which means collecting it daily over time.
+
+So that's what this repo now does. `collect_daily.py` runs every morning as a
+GitHub Action (`.github/workflows/collect.yml`) and saves each new day of
+prices, wind and solar forecasts and load to `data/collected/<report>/<date>.csv.gz`.
+Collection started on Dec 21, 2026, with the week ERCOT still had (prices from
+Dec 14). The first two wind and solar days are missing some forecast versions.
