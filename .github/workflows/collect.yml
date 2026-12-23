@@ -6,6 +6,8 @@ on:
     - cron: "7 12 * * *"    # backup in case the first one gets skipped
   workflow_dispatch:
 
+concurrency: collect
+
 permissions:
   contents: write
 
