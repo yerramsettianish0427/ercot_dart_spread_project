@@ -2,7 +2,8 @@ name: Collect ERCOT data
 
 on:
   schedule:
-    - cron: "17 14 * * *"   # daily, 8:17 AM Texas time
+    - cron: "7 7 * * *"     # daily; GitHub often starts these a few hours late
+    - cron: "7 12 * * *"    # backup in case the first one gets skipped
   workflow_dispatch:
 
 permissions:
